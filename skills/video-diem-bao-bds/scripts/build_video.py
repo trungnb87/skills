@@ -183,6 +183,9 @@ def build_html(spec, base, lines, scene_times, total):
     }
     for k, v in rep.items():
         tpl = tpl.replace(k, v)
+    # Phụ đề (caption trên video) mặc định TẮT theo yêu cầu anh Trung 07/12/2026; bật lại bằng "subtitles": true trong spec
+    if not spec.get("subtitles", False):
+        tpl = tpl.replace("</style>", "  .cap{display:none!important}\n</style>", 1)
     return add_fonts(tpl)
 
 

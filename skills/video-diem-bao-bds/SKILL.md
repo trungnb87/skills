@@ -44,6 +44,7 @@ Khi sửa script trong thư mục skill này (`dung.py`, `scripts/`, `assets/`),
 
 Rút ra từ số liệu kênh 21–25/11/2026: video 56 giây về thuế đất bỏ hoang đạt 775 view; các video 68–87 giây kẹt ở khoảng 130 view; video 171–213 giây chỉ 19–37 view. Những video ăn khách đều nói thẳng vào **tiền của người xem**. Những video còn lại thì giống hệt nhau trên lưới kênh, mở đầu bằng thanh tiêu đề, và caption chỉ là tên file kèm #xuhuong.
 
+- **Không phụ đề trên video** (anh Trung chốt 07/12/2026): phụ đề mặc định tắt, không cần đặt trong spec; muốn bật lại cho một video thì thêm `"subtitles": true`. Vì không có phụ đề, nội dung trên màn hình chỉ gồm khối chữ của cảnh và nguồn; chữ số lớn phải vừa khung (dùng `.big`, không dùng `.huge` cho số dài) và không đè lên khối khác.
 - **3 giây móc**: cảnh 1 là *cảnh móc*, gồm chân dung lớn của anh Trung và một câu móc chữ cực lớn, hiện ngay từ khung hình đầu tiên. Không có thanh tiêu đề, nguồn hay phụ đề. Script tự hiện header từ cảnh 2.
 - **3 ý**: thân video gồm đúng 3 ý, nói bằng lời "Thứ nhất…, Thứ hai…, Thứ ba…". **Trên màn hình không hiện bộ đếm hay chữ "Ý 1/3", "1/3"…** (anh Trung thấy quê); mỗi ý mở bằng một câu hỏi ngắn trong khối `kick`, ví dụ "Vì sao lại là Việt Nam?".
 - **1 câu kết**: kết bằng một câu chốt mạnh, tích cực, đọng lại ý chính (khối `.ask`). **Không kêu gọi bình luận** (không "Bình luận nhé", "Để lại bình luận", "Cho biết ý kiến") và không kết bằng câu "theo dõi kênh".
